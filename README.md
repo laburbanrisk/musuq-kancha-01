@@ -1,7 +1,7 @@
 <!-- mk-public-catalog-v1 -->
 <p><img src="isotipo.svg" width="64" alt="musuq kancha"></p>
 
-# musuq kancha #1
+# musuq kancha 4.1
 
 **Mercado inmobiliario y territorio**
 
@@ -25,7 +25,7 @@ Los precios son ofertas, no transacciones. Fecha de captación no verificable; i
 
 ## Acceso
 
-Esta es la documentación pública del instrumento #1. No contiene el motor, las bases de datos ni credenciales.
+Esta es la documentación pública del instrumento 4.1. No contiene el motor, las bases de datos ni credenciales.
 
 [Acceder a la aplicación (autenticación privada)](https://sistem-value.baujaussac.workers.dev/)
 
