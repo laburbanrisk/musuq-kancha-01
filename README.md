@@ -7,7 +7,7 @@
 
 v1.1.2 · aplicación privada
 
-[Ver ficha oficial](https://musuq-kancha.pages.dev/#/ficha/sistem-value) · [Colección de instrumentos](https://github.com/laburbanrisk/laburbanrisk)
+[Ver ficha oficial](https://musuqkancha.com/#/ficha/sistem-value) · [Colección de instrumentos](https://github.com/laburbanrisk/laburbanrisk)
 
 ## Alcance
 
@@ -31,5 +31,5 @@ Esta es la documentación pública del instrumento 4.1. No contiene el motor, la
 
 ---
 
-Miguel Angel Musucancha Restaure · [musuq kancha](https://musuq-kancha.pages.dev/)
+Miguel Angel Musucancha Restaure · [musuq kancha](https://musuqkancha.com/)
 
